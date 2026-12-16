@@ -1,0 +1,147 @@
+{
+  "github": {
+    "username": "Parthiban-Prince",
+    "profileUrl": "https://github.com/Parthiban-Prince"
+  },
+  "name": "PARTHIBAN",
+  "role": "Full-stack developer building cinematic web experiences \u00b7 Exploring AI/ML",
+  "location": "Chennai, India",
+  "photo": "https://avatars.githubusercontent.com/u/81295901?v=4",
+  "accent": "red",
+  "about": [
+    {
+      "message": "building a Tamil voice SLM and dataset pipeline",
+      "date": "today"
+    },
+    {
+      "message": "learning machine learning, OpenCV and deep learning",
+      "date": "this week"
+    },
+    {
+      "message": "shipped a MERN content-sharing platform",
+      "date": "last month"
+    },
+    {
+      "message": "started my computer science engineering journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "PostgreSQL",
+    "Python",
+    "NumPy",
+    "Pandas",
+    "scikit-learn",
+    "OpenCV",
+    "Git",
+    "Vite",
+    "C++"
+  ],
+  "projects": [
+    {
+      "name": "Content Sharing Platform",
+      "url": "https://github.com/Parthiban-Prince/Content-Sharing-Platform",
+      "description": "A creator-focused MERN platform for publishing posts, likes, profiles and media uploads.",
+      "language": "JavaScript",
+      "tags": [
+        "MERN",
+        "JWT",
+        "Cloudinary"
+      ]
+    },
+    {
+      "name": "Tournament Backend",
+      "url": "https://github.com/Parthiban-Prince/Tournament-create-Backend",
+      "description": "A Node.js and Express API for tournament creation, team management and related workflows.",
+      "language": "JavaScript",
+      "tags": [
+        "Node.js",
+        "REST API",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "E-Commerce Website",
+      "url": "https://github.com/Parthiban-Prince/E-Commerece",
+      "description": "A responsive storefront layout with featured products, navigation and a clean landing page.",
+      "language": "HTML",
+      "tags": [
+        "HTML",
+        "CSS",
+        "Responsive"
+      ]
+    },
+    {
+      "name": "Parallax Scrolling",
+      "url": "https://github.com/Parthiban-Prince/Parallax-Scrolling-awebsite",
+      "description": "A scrolling website with layered backgrounds and depth effects built with HTML and CSS.",
+      "language": "CSS",
+      "tags": [
+        "CSS",
+        "HTML",
+        "Animation"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Parthiban-Prince",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/parthiban1809",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:Parthibanprince143@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "font": {
+    "family": "JetBrains Mono",
+    "file": "./assets/JetBrainsMono-Regular.ttf"
+  },
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}
